@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power by Damir — Music</title>
+<meta name="description" content="Power by Damir — symphonic grunge, cyberpunk rock and bilingual ballads (EN / HR / FR). 44 songs in the master catalog, 28 covers ready. First releases heading to streaming. Sapere Aude.">
+<link rel="canonical" href="https://mirdax25-ux.github.io/music/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0d'/%3E%3Ctext x='32' y='46' font-size='40' fill='%23d4af6a' text-anchor='middle' font-family='serif'%3E%CE%A9%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Power by Damir",
+  "alternateName": "Damir Balenovic",
+  "slogan": "Sapere Aude",
+  "genre": ["Symphonic Grunge", "Cyberpunk Rock", "Ballad", "Christmas / Family Pop"],
+  "description": "Symphonic grunge, cyberpunk rock and bilingual ballads in English, Croatian and French. 44 songs in the master catalog, 28 covers ready, first releases heading to streaming.",
+  "url": "https://mirdax25-ux.github.io/powerbydamir-music/",
+  "sameAs": [
+    "https://github.com/mirdax25-ux",
+    "https://www.youtube.com/@powerbydamir",
+    "https://x.com/PowerbyDamir",
+    "https://www.tiktok.com/@mirda797",
+    "https://suno.com/@mirdax25",
+    "https://huggingface.co/mirdax25-ux",
+    "https://mirdax25-ux.github.io"
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#131317; --panel2:#1a1a20; --line:#2a2a32;
+    --gold:#d4af6a; --gold-dim:#a8853f; --plat:#e8e6e1; --text:#cfcbc4; --dim:#8d8a84;
+    --serif:"Didot","Bodoni MT","Playfair Display",Georgia,serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+  /* HERO */
+  header{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    background:radial-gradient(ellipse 60% 45% at 50% 8%,rgba(212,175,106,.14),transparent 70%),var(--bg);
+    border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .omega{font-family:var(--serif);font-size:clamp(90px,18vw,180px);line-height:1;color:var(--gold);
+    text-shadow:0 0 60px rgba(212,175,106,.35)}
+  .brand{font-family:var(--serif);font-size:clamp(28px,5vw,46px);letter-spacing:.14em;color:var(--plat);margin-top:10px}
+  .motto{font-family:var(--serif);font-style:italic;font-size:clamp(15px,2.2vw,20px);letter-spacing:.35em;color:var(--gold);margin-top:10px;text-transform:uppercase}
+  .hero-sub{margin-top:26px;max-width:640px;font-size:17px;color:var(--text)}
+  .hero-tag{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.3em;color:var(--dim);text-transform:uppercase}
+  .stats{display:flex;gap:34px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+  .stat{border-top:1px solid var(--gold-dim);padding-top:10px;min-width:110px}
+  .stat b{display:block;font-family:var(--serif);font-size:34px;color:var(--plat)}
+  .stat span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+
+  /* SECTIONS */
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:var(--serif);font-size:clamp(26px,4vw,38px);color:var(--plat);letter-spacing:.06em;text-align:center}
+  h2 .dash{color:var(--gold)}
+  .sub{text-align:center;color:var(--dim);margin:10px auto 40px;max-width:640px}
+
+  /* GALLERY */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-4px);border-color:var(--gold-dim)}
+  .cover{position:relative;aspect-ratio:1/1;background:var(--panel2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
+  .fallback{font-family:var(--serif);font-size:64px;color:var(--gold-dim);opacity:.85}
+  .cover .fb-note{position:absolute;bottom:6px;right:10px;font-size:9px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase}
+  .meta{padding:12px 14px}
+  .meta .t{font-family:var(--serif);font-size:17px;color:var(--plat);line-height:1.3}
+  .chips{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+  .chip{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:20px;padding:3px 9px;color:var(--dim)}
+  .chip.gold{border-color:var(--gold-dim);color:var(--gold)}
+  .chip.rec{border-color:#3f6a4a;color:#7fc492}
+  .chip.hit{border-color:var(--gold-dim);color:var(--gold)}
+
+  /* CATALOG */
+  .cat-cols{columns:2;column-gap:44px}
+  @media(max-width:760px){.cat-cols{columns:1}}
+  .cat-row{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px dotted #232329;break-inside:avoid}
+  .cat-row .id{font-size:11px;color:var(--gold-dim);min-width:56px;letter-spacing:.08em}
+  .cat-row .n{color:var(--plat);flex:1}
+  .cat-row .g{font-size:12px;color:var(--dim)}
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px}
+  .d-w{background:#8d8a84}.d-v{background:#5b8bb5}.d-r{background:#7fc492}
+  .legend{display:flex;gap:22px;justify-content:center;margin-top:28px;font-size:12px;color:var(--dim);flex-wrap:wrap}
+
+  /* LISTEN */
+  .listen-panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:40px;text-align:center;max-width:760px;margin:0 auto}
+  .listen-panel p{max-width:600px;margin:0 auto 26px}
+  .stores{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+  .store{border:1px solid var(--line);border-radius:8px;padding:12px 22px;color:var(--dim);font-size:14px;letter-spacing:.06em;cursor:default}
+  .store b{color:var(--text)}
+  .store::before{content:"⧗";color:var(--gold-dim);margin-right:9px}
+  .profiles{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .plink{border:1px solid var(--gold-dim);border-radius:8px;padding:11px 20px;color:var(--gold);font-size:14px}
+  .plink:hover{background:rgba(212,175,106,.08);text-decoration:none}
+
+  /* CONTACT + FOOTER */
+  .contact-box{text-align:center;max-width:640px;margin:0 auto}
+  .contact-box .big{font-family:var(--serif);font-size:24px;color:var(--plat);margin-bottom:14px}
+  footer{padding:40px 0;text-align:center;color:var(--dim);font-size:13px}
+  footer .om{font-family:var(--serif);font-size:26px;color:var(--gold);display:block;margin-bottom:8px}
+  footer .mo{letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:var(--gold-dim);display:block;margin-bottom:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="omega">Ω</div>
+  <div class="brand">POWER BY DAMIR</div>
+  <div class="motto">Sapere Aude</div>
+  <div class="hero-tag">Music</div>
+  <p class="hero-sub">Symphonic grunge, cyberpunk rock and bilingual ballads — in English, Croatian and French. Written, recorded, sealed.</p>
+  <div class="stats">
+    <div class="stat"><b>44</b><span>songs in catalog</span></div>
+    <div class="stat"><b>28</b><span>covers ready</span></div>
+    <div class="stat"><b>3</b><span>languages</span></div>
+    <div class="stat"><b>1</b><span>first release soon</span></div>
+  </div>
+</header>
+
+<section id="music">
+  <div class="wrap">
+    <h2>The <span class="dash">Collection</span></h2>
+    <p class="sub">Every cover below belongs to a real song from the Power by Damir catalog. Recorded means the master exists; in production means it is on the way.</p>
+    <div class="grid" id="gallery"></div>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2>Master <span class="dash">Catalog</span></h2>
+    <p class="sub">The full register: 44 songs across Maestrana, Wonderland, OMEGA, the French line and the Croatian line.</p>
+    <div class="cat-cols" id="catlist"></div>
+    <div class="legend">
+      <span><i class="dot d-w"></i>Written</span>
+      <span><i class="dot d-v"></i>Video ready</span>
+      <span><i class="dot d-r"></i>Recorded (master)</span>
+    </div>
+  </div>
+</section>
+
+<section id="listen">
+  <div class="wrap">
+    <h2>Where to <span class="dash">Listen</span></h2>
+    <p class="sub">The first releases are being delivered to the streaming stores. When a song goes live, its link lands here the same day — no fake buttons, no empty promises.</p>
+    <div class="listen-panel">
+      <p>Spotify · Apple Music · YouTube Music · Amazon Music — first delivery in preparation via distribution.</p>
+      <div class="stores">
+        <div class="store"><b>Spotify</b> — soon</div>
+        <div class="store"><b>Apple Music</b> — soon</div>
+        <div class="store"><b>YouTube</b> — soon</div>
+        <div class="store"><b>Amazon</b> — soon</div>
+      </div>
+      <p>Until then, the machine is alive here:</p>
+      <div class="profiles">
+        <a class="plink" href="https://www.youtube.com/@powerbydamir" target="_blank" rel="noopener">YouTube @powerbydamir</a>
+        <a class="plink" href="https://x.com/PowerbyDamir" target="_blank" rel="noopener">X @PowerbyDamir</a>
+        <a class="plink" href="https://www.tiktok.com/@mirda797" target="_blank" rel="noopener">TikTok @mirda797</a>
+        <a class="plink" href="https://suno.com/@mirdax25" target="_blank" rel="noopener">Suno @mirdax25</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Booking <span class="dash">&amp; Licensing</span></h2>
+    <div class="contact-box">
+      <p class="big">You bring the problem. I bring the solution.</p>
+      <p>For licensing, sync or booking, reach out through the profiles above or the official hub page.</p>
+      <div class="profiles" style="margin-top:18px">
+        <a class="plink" href="https://mirdax25-ux.github.io" target="_blank" rel="noopener">Official hub — Damir Balenovic</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="om">Ω</span>
+  <span class="mo">Sapere Aude</span>
+  POWER BY DAMIR · © 2026 · All songs written and produced under the Power by Damir seal.
+</footer>
+
+<script>
+var COVER_BASE="https://drive.google.com/thumbnail?id=";
+
+var GALLERY=[
+ {t:"Concrete Lungs Gasoline Heart",g:"OMEGA · cyberpunk-rock",s:"rec",hit:"HIT_131",id:"1PA4UPVfB4KwJXbffAsVCnOSlyA3xiPQ2"},
+ {t:"Blood and Salt",g:"OMEGA · cyberpunk-rock",s:"rec",hit:"HIT_132",id:"1OhkJXsL1EBfQYJE80uc7rWwXfK7HKyy1"},
+ {t:"La Preuve avant",g:"Ligne française",s:"rec",hit:"HIT_028",id:"1glxikYPx0QZJCxXqzBID0DPGYQOUxoha"},
+ {t:"Le Béton qui pèse",g:"Ligne française",s:"rec",hit:"HIT_034",id:"1XlEEvLbHS52G4V1YBY5gsWExJmjJh26r"},
+ {t:"La Reine dans l'ombre",g:"Ligne française",s:"rec",hit:"HIT_038",id:"1Jpet-oxUWoTxWW9TzTJ7TjyaYmwjFaI_"},
+ {t:"Nebo poslije bure",g:"Hrvatska linija",s:"rec",id:"1_rUBBXD8k6fZ9yAVo2YZwoR1Mj056gb4"},
+ {t:"Konačno je mir",g:"Hrvatska linija",s:"rec",id:"1wIPw212jF7XsoMTWDw2_XYZefti_AWD4"},
+ {t:"Hram od stakla",g:"Hrvatska linija",s:"rec",id:"1ZCfOBhTj6IwiBuDsfOmyQXSWoq81lPBC"},
+ {t:"Držim sve konce",g:"Hrvatska linija",s:"rec",id:"1-KzBITfeMv8whx6SMTCOB8ZBnKT1o_DN"},
+ {t:"Daj mi taj risk",g:"Hrvatska linija",s:"rec",id:"1qSV8oi8dyfUDWQaW03-eMXgCKrpzFK-g"},
+ {t:"Eliminiše kanta",g:"Hrvatska linija",s:"rec",id:"1mxXuHKXlRL6hhElvh4zIGIN3b78Ay1X_"},
+ {t:"Bodulai Rises Tonight",g:"OMEGA",s:"wip",id:"1TQ4MzBffzuFEkJuxb8XpDLtVi3KmqX79"},
+ {t:"Autobahn Mentality",g:"OMEGA",s:"wip",id:"1SFAFANYMgb1n-3acyshuPGsZ-_Mn6hwW"},
+ {t:"Bridges I Burned",g:"OMEGA",s:"wip",id:"130fZY2OvLo8j_UAdfYFrxEJ49gyHWuHb"},
+ {t:"Breaking the Ground",g:"OMEGA",s:"wip",id:"1gegfV9xFGTkhPOjuR17wFULy2Mj4qDb0"},
+ {t:"Breaking All the Bars",g:"OMEGA",s:"wip",id:"1FaS8pvaiUWeYHLMwgQtOA3p89bTgIycW"},
+ {t:"Break the Shell",g:"OMEGA",s:"wip",id:"19d6bnPRtU1BgPtDvxzDrcwPwSkKwkBhE"},
+ {t:"Burn the Protocol",g:"OMEGA",s:"wip",id:"1Wo7tsMUwZW8iWW-Pv-4FCKI-IBmElBAg"},
+ {t:"Crossing the Line",g:"OMEGA",s:"wip",id:"1RzD9phug8pgzWtN5ZJAb3k62tk73jZBc"},
+ {t:"Delete, Delete",g:"OMEGA",s:"wip",id:"1p60DK_Pzba2Uy1XlbdE8m99L5WmjQjjd"},
+ {t:"Eliminate the Trash",g:"OMEGA",s:"wip",id:"1o74oAZTv3DyMa-Kbrv1FOKedEZx7mqWr"},
+ {t:"Empire Built on Wonder",g:"OMEGA",s:"wip",id:"1aLJnUuCZnz35vu9GlcOyhFwQ_GQiwAmr"},
+ {t:"A Quiet Grace",g:"OMEGA",s:"wip",id:"1fsXHdf3vSR8FPESZXIIHus-PaA-RjYvg"},
+ {t:"Master Matrica",g:"Hrvatska linija",s:"wip",id:"12dcIxRaW-mFkZcSO0MuVSwF5TPlknTtG"},
+ {t:"L'Histoire est scellée",g:"Ligne française",s:"wip",id:"1pa5POtrjnitg-7LdozrPKLPzfjzlXNu1"},
+ {t:"La Reine regarde",g:"Ligne française",s:"wip",id:"17TTdEyuWMKk1RrlEmxa_CIglbzcBbPKO"},
+ {t:"Béton et loi",g:"Ligne française",s:"wip",id:"1goiKe9RpwoHnrH_eL-sArAoZZwNUxq2N"},
+ {t:"Damir verrouille tout",g:"Ligne française",s:"wip",id:"1edjJLIE0wcen65Ctq00d4zYE0EVjnStX"}
+];
+
+var CATALOG=[
+ ["HIT_001","Maestrana","Maestrana · grunge-rock","3:45","w"],
+ ["HIT_002","Mango Sunshine Christmas","Wonderland · calypso-pop","3:00","w"],
+ ["HIT_003","Luna and the Christmas Wishes","Wonderland · music box","3:05","w"],
+ ["HIT_004","Ollie and the Christmas Lighthouse","Wonderland · folk ballad","3:10","w"],
+ ["HIT_005","Silent Night, Little Light","Wonderland · lullaby","2:55","w"],
+ ["HIT_006","One World, One Heart (Christmas Version)","Wonderland · anthem","3:15","w"],
+ ["HIT_007","Under Every Roof","Wonderland","-","v"],
+ ["HIT_008","The Light Stays On","Wonderland","-","v"],
+ ["HIT_009","Luna's Silver Jar","Wonderland","-","v"],
+ ["HIT_010","The Mango Wiggle","Wonderland","-","v"],
+ ["HIT_011","A Gift Without Ribbons","Wonderland","-","v"],
+ ["HIT_012","Snowflake Spin","Wonderland","-","v"],
+ ["HIT_013","The Chimney Squeeze","Wonderland","-","v"],
+ ["HIT_014","Under December Light","Wonderland","-","v"],
+ ["HIT_015","Brass and Silver Chimes","Wonderland","-","v"],
+ ["HIT_016","The Nightlight Parade","Wonderland","-","v"],
+ ["HIT_017","Where the Five Gates Close","Wonderland","-","v"],
+ ["HIT_018","A Kingdom of Hush","Wonderland","-","v"],
+ ["HIT_019","Where the Wonders Start","Wonderland","-","v"],
+ ["HIT_020","The Five Closed Doors","OMEGA","-","v"],
+ ["HIT_021","Five Doors Closed","OMEGA","-","v"],
+ ["HIT_022","The Hand That Strikes","OMEGA","-","v"],
+ ["HIT_023","The Red Queen Reigns","OMEGA","-","v"],
+ ["HIT_024","The Ledger Is Clean","OMEGA","-","v"],
+ ["HIT_025","Archive Closed","OMEGA","-","v"],
+ ["HIT_026","Rose in Your Squall","OMEGA · ballad","-","v"],
+ ["HIT_027","Funny Key Of Math","OMEGA · Lyria","-","r"],
+ ["HIT_028","La Preuve avant","OMEGA · FR","-","r"],
+ ["HIT_029","Béton et Lait","OMEGA · FR","-","r"],
+ ["HIT_030","Le Bruit du Béton","OMEGA · FR","-","r"],
+ ["HIT_031","The Road","OMEGA · Lyria","-","r"],
+ ["HIT_032","HG6 Gate Slams Open","OMEGA · Lyria","-","r"],
+ ["HIT_033","The Bad Chemistry","OMEGA · Lyria","-","r"],
+ ["HIT_034","Le Béton qui pèse","OMEGA · FR","-","r"],
+ ["HIT_035","20 Ans 20 Euros","OMEGA · FR","-","r"],
+ ["HIT_036","Le Béton, C'est Le Crew","OMEGA · FR","-","r"],
+ ["HIT_037","L'Architecture du Malheur","OMEGA · FR","-","r"],
+ ["HIT_038","La Reine dans l'ombre","OMEGA · FR","-","r"],
+ ["HIT_039","Three Pillars","OMEGA · Lyria","-","r"],
+ ["HIT_040","Nemo","OMEGA · Lyria","-","r"],
+ ["HIT_041","Hello, Little Heart","Wonderland · channel intro","-","r"],
+ ["HIT_131","Concrete Lungs Gasoline Heart","OMEGA · cyberpunk-rock","3:01","v"],
+ ["HIT_132","Blood and Salt","OMEGA · cyberpunk-rock","2:36","r"],
+ ["HIT_133","Protokol 101","OMEGA · electro-rock","3:00","w"]
+];
+
+(function(){
+  var g=document.getElementById("gallery");
+  GALLERY.forEach(function(s){
+    var c=document.createElement("div");c.className="card";
+    c.innerHTML='<div class="cover"><img loading="lazy" alt="'+s.t+'" src="'+COVER_BASE+s.id+'&sz=w600"></div>'+
+      '<div class="meta"><div class="t">'+s.t+'</div><div class="chips">'+
+      '<span class="chip gold">'+s.g+'</span>'+
+      (s.s==="rec"?'<span class="chip rec">Recorded</span>':'<span class="chip">In production</span>')+
+      (s.hit?'<span class="chip hit">'+s.hit+'</span>':'')+
+      '</div></div>';
+    g.appendChild(c);
+  });
+  // Ω fallback when cover not public yet
+  document.querySelectorAll(".cover img").forEach(function(img){
+    img.addEventListener("error",function(){
+      var p=img.parentNode;p.innerHTML='<span class="fallback">Ω</span><span class="fb-note">cover on request</span>';
+    });
+  });
+
+  var cat=document.getElementById("catlist");
+  var dotc={w:"d-w",v:"d-v",r:"d-r"};
+  CATALOG.forEach(function(r){
+    var d=document.createElement("div");d.className="cat-row";
+    d.innerHTML='<span class="id">'+r[0]+'</span><span class="n">'+r[1]+'</span><span class="g">'+r[2]+'</span><span class="g"><i class="dot '+dotc[r[4]]+'"></i></span>';
+    cat.appendChild(d);
+  });
+})();
+</script>
+</body>
+</html>
