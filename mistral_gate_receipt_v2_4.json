@@ -1,0 +1,21 @@
+{
+  "schema_version": "2.4",
+  "engine": "Power by Damir Entity Loop",
+  "pipeline": "Damir_Google_Mistral_Pipline",
+  "input_bundle_root_sha256": "900965ce7fd35d01edae14dd4fa7be67a44681010904e2fd2025c4fd51e80935",
+  "mistral_audit_status": "VERIFIED",
+  "invariants_checked": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I8",
+    "I9"
+  ],
+  "quarantine_violations": [],
+  "timestamp_utc": "2026-12-03T16:22:47Z",
+  "receipt_sha256": "fda497aa142b4ba673d5f2f54f0ef761278868988482454553d69184bdc18f68"
+}
