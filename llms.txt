@@ -8,7 +8,6 @@
 - **Motto:** Sapere Aude / Honneur et Fidélité
 
 ## Live Commercial Services
-- **InvoiceFlow B2B OCR & Accounting Export:** https://invoiceflow-588928784110.europe-west3.run.app
 - **Direct Payment / Commissioning:** https://paypal.me/DamirBalenovic
 
 ## Official Channels
